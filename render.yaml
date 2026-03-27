@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: rhs-prms-backend
+    env: node
+    region: singapore
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: MONGODB_URI
+        value: mongodb+srv://tmahata0100_db_user:sjI4p9mBZucFQ7kY@cluster0.jbqjbsg.mongodb.net/rhsprms?retryWrites=true&w=majority&appName=Cluster0
+      - key: JWT_SECRET
+        value: rhs_prms_secret_key_2026_tmahata_secure_jwt
+      - key: NODE_ENV
+        value: production
